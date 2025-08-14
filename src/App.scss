@@ -1,0 +1,153 @@
+/* General page animation */
+@keyframes pageLoad {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Fade-in from bottom */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scale and shadow effect on button hover */
+@keyframes buttonHoverScale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Spinner animation */
+@keyframes spinnerRotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bggb{
+  background: 
+  linear-gradient(to bottom right, rgba(29, 82, 66, 0.8), rgba(43, 106, 106, 0.856)),/* Gradient overlay with transparency */
+  url('./components/gold.jfif'); /* Replace 'your-image-url.jpg' with the actual URL of your image */
+}
+.App {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  animation: pageLoad 1s ease-out;
+}
+
+.main-logo {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.bg-card {
+  background-color: #F9EEE7;
+  border: 2px solid black;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 1s ease-out;
+}
+
+.text-card-foreground {
+  color: #282c34;
+}
+
+h2 {
+  animation: fadeInUp 1s ease-out;
+}
+
+p {
+  animation: fadeInUp 1s ease-out;
+}
+
+button {
+  background-color: #61dafb;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background-color: #4a90e2;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  animation: buttonHoverScale 0.3s ease;
+}
+
+.save-btn {
+  background-color: #369bdf;
+  color: #F9EEE7;
+  border: 2px solid black;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.save-btn:hover {
+  background-color: #2a6fb5;
+  transform: scale(1.05);
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #61dafb;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spinnerRotation 1s linear infinite;
+}
+
+.card {
+  background: #2e2e2e;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  margin: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
